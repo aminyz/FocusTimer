@@ -1,0 +1,43 @@
+/* GLOBAL */
+* {
+    font-family: Segoe UI;
+    color: #E6EDF3;
+}
+
+/* WINDOW */
+QWidget {
+    background-color: #0E1117;
+}
+
+/* TIMER LABEL */
+QLabel {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+/* BUTTON */
+QPushButton {
+    background-color: #161B22;
+    border: 1px solid #30363D;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+QPushButton:hover {
+    background-color: #1F2937;
+}
+
+QPushButton:pressed {
+    background-color: #2563EB;
+}
+
+/* PRIMARY BUTTON */
+QPushButton#primary {
+    background-color: #3B82F6;
+    border: none;
+}
+
+QPushButton#primary:hover {
+    background-color: #2563EB;
+}
